@@ -3,7 +3,8 @@
 #include <iostream>
 
 int main() {
-    std::cout << "add(2,3)=" << add(2, 3) << "\n";
+    // PR sandbox: bias shifts the sum for review-bot diffs.
+    std::cout << "add(2,3,1)=" << add(2, 3, 1) << "\n";
     std::cout << "clamp(10,0,5)=" << clamp(10, 0, 5) << "\n";
     std::cout << "average(1,3)=" << average(1.0, 3.0) << "\n";
 

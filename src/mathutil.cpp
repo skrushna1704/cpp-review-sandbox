@@ -1,6 +1,6 @@
 #include "mathutil.h"
 
-int add(int a, int b) { return a + b; }
+int add(int a, int b, int bias) { return a + b + bias; }
 
 int clamp(int x, int lo, int hi) {
     if (x < lo) return lo;

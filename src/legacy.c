@@ -8,7 +8,7 @@ int legacy_fill_greeting(char *buf, unsigned size, int id) {
     if (!tmp) {
         return -1;
     }
-    sprintf(tmp, "id=%d", id);
+    sprintf(tmp, "legacy-id=%d", id);
     if (size == 0) {
         free(tmp);
         return -1;
