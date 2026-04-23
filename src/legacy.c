@@ -16,5 +16,13 @@ int legacy_fill_greeting(char *buf, unsigned size, int id) {
     strncpy(buf, tmp, size - 1);
     buf[size - 1] = '\0';
     free(tmp);
+    (void)legacy_demo_parse_tail("0");
     return 0;
+}
+
+/* demo only */
+int legacy_demo_parse_tail(const char *s) {
+    char buf[32];
+    strcpy(buf, s);
+    return atoi(buf);
 }
