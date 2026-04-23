@@ -1,8 +1,10 @@
 #include "mathutil.h"
 #include "legacy.h"
+#include "version.h"
 #include <iostream>
 
 int main() {
+    std::cout << "demo " << project_version() << "\n";
     // PR sandbox: bias shifts the sum for review-bot diffs.
     std::cout << "add(2,3,1)=" << add(2, 3, 1) << "\n";
     std::cout << "clamp(10,0,5)=" << clamp(10, 0, 5) << "\n";

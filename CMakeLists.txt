@@ -25,6 +25,7 @@ set(CMAKE_C_STANDARD_REQUIRED ON)
 add_executable(demo
     src/main.cpp
     src/mathutil.cpp
+    src/version.c
     src/legacy.c
 )
 
